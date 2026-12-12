@@ -153,6 +153,12 @@ High-value contributions needed right now:
 - **Translations** for any of TEKA NEXUS's seven locales (`en · fa · ar · es · fr · ru · zh`).
 - **Lesson and challenge proposals** for the NEXUS academy tracks.
 
+### 🤝 JOIN THE TEAM — دنبال سرمایه‌گذار و هم‌تیم هستیم
+
+**TEKA-UNIVERSE is looking for investors and team members.** We need AI/ML engineers, Three.js/WebGL frontend developers, product & motion designers, community managers and backend/DevOps — with early co-founder-level ownership. Investors (angels / pre-seed / strategic) get a live walkthrough of the platform.
+
+→ Say hello: [Recruitment discussion](https://github.com/TEKAweb/TEKA-UNIVERSE/discussions/11) · [Recruitment issue](https://github.com/TEKAweb/TEKA-UNIVERSE/issues/12) · [t.me/TEKAOfficial](https://t.me/TEKAOfficial)
+
 ## 09 — CONNECT WITH TEKA
 
 <div align="center">
@@ -163,6 +169,7 @@ High-value contributions needed right now:
 | **X / Twitter** | [@TEKAweb3](https://x.com/TEKAweb3) |
 | **Telegram** | [t.me/TEKAOfficial](https://t.me/TEKAOfficial) |
 | **Email** | [tekaweb3@gmail.com](mailto:tekaweb3@gmail.com) |
+| **Team & Investors** | [Recruitment discussion](https://github.com/TEKAweb/TEKA-UNIVERSE/discussions/11) |
 | **Live flagship experience** | [teka-web-beta.vercel.app](https://teka-web-beta.vercel.app) |
 
 </div>
